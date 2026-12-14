@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/dependabot.yaml': []
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'streetsidesoftware/cspell-action@v9.3.0'
+        - 'streetsidesoftware/cspell-action@v10.0.0'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -15,8 +15,8 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'streetsidesoftware/cspell-action@v9.3.0':
-        ref: 'v9.3.0'
-        commit: 'sha1-6775881c37fa4d293f36b318316d59d03c839b39'
+    'streetsidesoftware/cspell-action@v10.0.0':
+        ref: 'v10.0.0'
+        commit: 'sha1-8b9cb07fd664a567beafb195df6be8dd0e0aa510'
         owner_id: 50543896
         repo_id: 243818802
